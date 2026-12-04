@@ -46,11 +46,3 @@ Steps:
 3. Record the error message.
 
 Expected result: The script handles the error without silently failing.
-
-## Evidence
-
-Add screenshots of:
-- Wazuh FIM alert
-- VirusTotal lookup
-- Active Response execution
-- Quarantined test file
