@@ -90,7 +90,10 @@ wazuh-virustotal-integration/
 │   ├── remove-threat-linux.sh    # Active response script for Linux endpoints
 │   └── remove-threat-windows.ps1 # Active response script for Windows endpoints
 └── docs/
-    └── architecture.md           # Extended architecture notes / diagram
+│   └── architecture.md           # Extended architecture notes / diagram
+│   ├── installation-guide.md
+│   ├── test-scenarios.md
+│   └── security-considerations.md
 ```
 
 ---
